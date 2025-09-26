@@ -1,0 +1,35 @@
+* {
+    padding:0;
+    margin:0;
+}
+.map{
+    display:flex;
+    padding:25vh 25vh 25vw 25vw;
+    width: 25vw;
+    height: 25vw;
+    flex-direction: column;
+}
+.column{
+    display: flex;
+    width: auto;
+    height: auto;
+    flex: 1 1 0;
+
+}
+.cell, .queen, .cross{
+    display: flex;
+    border: solid black 1px;
+    flex: 1 1 0;
+
+}
+.queen {
+    background-image:  url("https://static.vecteezy.com/system/resources/thumbnails/021/013/496/small/crown-icon-on-transparent-background-free-png.png");
+    background-size: contain ;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.cross {
+    background-image:  url("https://cdn-icons-png.flaticon.com/512/54/54973.png");
+    background-size: contain ;
+    background-position: center;
+    background-repeat: no-repeat;}
